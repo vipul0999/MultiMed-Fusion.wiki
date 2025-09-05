@@ -9,7 +9,7 @@ This page introduces the members of our development team. Each of us has contrib
 ### Member 1: Vipul Kale
 
   * **GitHub Username**s:`vipul0999`
-  * **Link to Profile: [Github](https://github.com/vipul0999)
+  * **Link to Profile**: [Github](https://github.com/vipul0999)
   * **Strengths & Interests:**
       * **Strengths: Software Development and architecture,  AWS  ,CI/CD Pipelines .
 
@@ -20,8 +20,8 @@ This page introduces the members of our development team. Each of us has contrib
 
 ### **Member 2: Sai Srinivas Kanneganti**
 
-  * **GitHub:`Saisrinivas-s575720`
-  * **Link to Profile:[Github](https://github.com/Saisrnivas-s575720)
+  * **GitHub Username**:`Saisrinivas-s575720`
+  * **Link to Profile**:[Github](https://github.com/Saisrnivas-s575720)
   * **Strengths & Interests:**
       * **Strengths: Mearnstack , MongoDB , UI .
       * **Interests:Cybersecurity , System Design and Graphic Design
@@ -30,7 +30,7 @@ This page introduces the members of our development team. Each of us has contrib
 
 ### **Member 3: Charan Reddy Chilipireddy**
 
-  * **GitHub:`CharanReddy2504`
+  * **GitHub Username**:`CharanReddy2504`
   * **Link to Profile:** [Github](https://github.com/CharanReddy2504)
   * **Strengths & Interests:**
       * **Strengths:Python,  Data science .
