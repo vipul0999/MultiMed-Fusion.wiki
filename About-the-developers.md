@@ -1,8 +1,4 @@
-That's an excellent idea. A well-structured Markdown file will make your "About the Developers" page look clean and professional.
 
-Here is a simple, easy-to-read template you can use. Just have each of your team members copy and paste their information into the file.
-
------
 
 ### **About the Developers**
 
