@@ -8,7 +8,7 @@ This page introduces the members of our development team. Each of us has contrib
 
 ### Member 1: Vipul Kale
 
-  * **GitHub Username:`vipul0999`
+  * **GitHub Username**s:`vipul0999`
   * **Link to Profile: [Github](https://github.com/vipul0999)
   * **Strengths & Interests:**
       * **Strengths: Software Development and architecture,  AWS  ,CI/CD Pipelines .
