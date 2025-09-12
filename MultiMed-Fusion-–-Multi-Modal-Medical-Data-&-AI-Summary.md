@@ -4,8 +4,7 @@ Doctors deal with all kinds of patient information every day. They look at lab r
 
 The problem gets worse as more data keeps adding. Every test, scan, or appointment adds another file, but instead of going into one clear record, the information ends up spread around in different places and formats. When doctors need to act fast, they waste time looking through reports and can easily miss something important. 
 
-### Problem 1: 
-***Information in Various Files and Formats ***
+### Problem 1: Information in Various Files and Formats ###
 Records show up in all sorts of forms—PDFs, spreadsheets, scanned images, even handwritten notes. Each one looks different and needs to be read in its own way. Doctors end up bouncing between formats, which slows them down and makes it tough to compare details side by side. 
 
 ### Problem 2: 
