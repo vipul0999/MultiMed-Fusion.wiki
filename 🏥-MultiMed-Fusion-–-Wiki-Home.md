@@ -1,0 +1,44 @@
+Welcome to the **MultiMed Fusion Project Wiki**.  
+This space documents our client meetings, project progress, technical details, and developer contributions.  
+
+---
+
+## 📌 Project Overview
+MultiMed Fusion is a tool that collects medical files like lab reports, medical images, and audio notes, then uses AI to create **easy-to-read summaries** for doctors.  
+The system ensures **patient privacy** by anonymizing sensitive data before storage and display.  
+
+---
+
+## 📑 Key Pages
+
+### 📘 Project Planning
+- [Project Charter](Project-Charter)  
+- [Problem Statement](Problem-Statement)  
+- [Functional Requirements](Functional-Requirements)  
+- [Environment Setup](env_setup)  
+
+### 📝 Meetings & Logs
+- [Meeting Minutes – 08/27/2025](Meeting-Minutes---08-27-2025)  
+- [Client Meeting – Problem Statement & Progress (09/10/2025)](Client-Meeting-Problem-Statement-&-Progress)  
+- [Daily Log – 09/05/2025](Daily-Log-2025-09-05)  
+
+### 👩‍💻 Development
+- [Backend Features](backend_features)  
+- [Frontend Features](frontend_features) _(to be added)_  
+- [About the Developers](About-the-Developers)  
+
+---
+
+## 🚀 Current Progress
+- Drafted and refined the **Problem Statement** (revision in progress after client feedback).  
+- Created the **Project Charter** and initial **Functional Requirements**.  
+- Completed **project iteration planning** and started coding backend features (file upload, anonymization).  
+- Prepared **dashboard mockups** for the doctor’s summary view.  
+
+---
+
+## 👥 Team Members
+- **Vipul Kale** – Manager  
+- **Srinivas** – Frontend Developer  
+- **Anil** – Backend Developer  
+- **Charan** – Tester
