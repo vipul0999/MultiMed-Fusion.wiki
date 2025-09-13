@@ -29,9 +29,8 @@ We had a meeting with our client **Dr. Mark Chai.**
 
 ---
 
-## Meeting Minutes – 10 minutes
-
-**Date:** Wednesday, 08/27/2025  
+## Meeting Minutes –0
+ 
 **Time:** 9:00 am  
 **Location:** In-class  
 
