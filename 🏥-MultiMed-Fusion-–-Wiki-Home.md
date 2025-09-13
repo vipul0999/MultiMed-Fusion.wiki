@@ -18,7 +18,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Environment Setup](env_setup)  
 
 ### 📝 Meetings & Logs
-- [Meeting Minutes – 08/27/2025](Meeting-Minutes---08-27-2025)  
+- [Meeting Minutes Minutes 0](Meeting-Minutes---08-27-2025)  
 - [Client Meeting – Problem Statement & Progress (09/10/2025)](Client-Meeting-Problem-Statement-&-Progress)  
 - [Daily Log – 09/05/2025](Daily-Log-2025-09-05)  
 
