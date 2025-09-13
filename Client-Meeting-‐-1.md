@@ -67,7 +67,7 @@ We will present:
 ---
 
 ### Next Meeting
-**Date:** Wednesday, 09/08/2025  
+**Date:** Wednesday, 09/10/2025  
 **Time:** 9:00 am  
 **Location:** In-class  
 
