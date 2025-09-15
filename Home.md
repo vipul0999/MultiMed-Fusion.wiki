@@ -14,8 +14,8 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 ### 📘 Project Planning
 - [Project Charter](./Project-Charter)  
 - [Problem Statement](./Problem-Statement)  
-- [Functional Requirements](Functional-Requirements)  
-- [Environment Setup](env_setup)  
+- [Functional Requirements](./Functional-Requirements)  
+- [Environment Setup](./env_setup)  
 
 ### 📝 Meetings & Logs
 - [Meeting Minutes - 0](https://github.com/vipul0999/MultiMed-Fusion/wiki/Meeting-Minutes-0)  
@@ -24,9 +24,9 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Daily Log – 09/05/2025](Daily-Log-2025-09-05)  
 
 ### 👩‍💻 Development
-- [Backend Features](backend_features)  
+- [Backend Features](./backend_features)  
 - [Frontend Features](frontend_features) _(to be added)_  
-- [About the Developers](About-the-Developers)  
+- [About the Developers](./About-the-Developers)  
 
 ---
 
