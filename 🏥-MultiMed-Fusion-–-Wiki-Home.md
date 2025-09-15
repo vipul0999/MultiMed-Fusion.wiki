@@ -13,7 +13,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 
 ### 📘 Project Planning
 - [Project Charter](./Project-Charter–MultiMed-Fusion)  
-- [Problem Statement](Problem-Statement)  
+- [Problem Statement](./Problem-Statement)  
 - [Functional Requirements](Functional-Requirements)  
 - [Environment Setup](env_setup)  
 
