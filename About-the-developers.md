@@ -38,7 +38,7 @@ This page introduces the members of our development team. Each of us has contrib
 
 -----
 
-### **Member 4:Anil Pandey
+### Member 4:Anil Pandey
 
   * **GitHub Username**:`b-rabbit091`
   * **Link to Profile:** [Github](https://github.com/b-rabbit091)
