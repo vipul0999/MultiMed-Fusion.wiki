@@ -16,7 +16,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Problem Statement](./Problem-Statement)  
 - [Functional Requirements](./Functional-Requirements)  
 - [Environment Setup](./env_setup)  
-- [Environment Setup](./List of Proposed Prototypes)  
+- [Environment Setup](./List-of-Proposed-Prototypes)  
 
 ### 📝 Meetings & Logs
 - [Meeting Minutes - 0](https://github.com/vipul0999/MultiMed-Fusion/wiki/Meeting-Minutes-0)  
