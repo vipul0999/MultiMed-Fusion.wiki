@@ -2,7 +2,7 @@
 
 ---
 
-## 📌 User Stories
+## 📌 User Stories (Connextra Format)
 
 ### File Upload
 As a **doctor**, I can **upload lab reports, medical images, and audio notes** so that **I can centralize patient data in one system**.  
