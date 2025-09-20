@@ -102,8 +102,9 @@ The diagram show the following actors and interactions:
 - **Patient** → Anonymize Data (expectation)  
 - **Tester** → Testing & Validation  
 - **System** → Performs anonymization, AI summarization, and file management  
-## 📊 Use Case Diagram – MultiMed Fusion
 
-![Use Case Diagram](https://github.com/vipul0999/MultiMed-Fusion/wiki/Images/use-case-diagram.png)
+
+<img width="768" height="184" alt="use_case_diagram" src="https://github.com/user-attachments/assets/a7c476a9-8a91-4d84-81ff-1fd9dcdce7f2" />
+
 
 
