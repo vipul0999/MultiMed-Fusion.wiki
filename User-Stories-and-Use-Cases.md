@@ -94,12 +94,16 @@ As a **doctor**, I can **export summaries to PDF/CSV** so that **I can attach th
 
 ---
 
-## 📊 Use Case Diagram (to be added)
+## 📊 Use Case Diagram
 
-The diagram should show the following actors and interactions:
+The diagram show the following actors and interactions:
 
 - **Doctor** → Upload File, Generate AI Summary, Verify Original Files, Export Report  
 - **Patient** → Anonymize Data (expectation)  
 - **Tester** → Testing & Validation  
 - **System** → Performs anonymization, AI summarization, and file management  
+## 📊 Use Case Diagram – MultiMed Fusion
+
+![Use Case Diagram](https://github.com/vipul0999/MultiMed-Fusion/wiki/Images/use-case-diagram.png)
+
 
