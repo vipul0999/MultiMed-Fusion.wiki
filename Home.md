@@ -42,5 +42,5 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 ## 👥 Team Members
 - **Vipul Kale** – Manager  
 - **Srinivas** – Frontend Developer  
-- **Anil** – Backend Developer  
+- **Anil Pandey** – Backend Developer  
 - **Charan** – Tester
