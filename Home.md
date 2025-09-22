@@ -15,7 +15,6 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Project Charter](./Project-Charter)  
 - [Problem Statement](./Problem-Statement)  
 - [Functional Requirements](./Functional-Requirements)  
-- [Environment Setup](./env_setup)  
 - [List of Proposed Prototypes](./List-of-Proposed-Prototypes)
 - [User Stories and Use Cases](./User-Stories-and-Use-Cases)  
 
