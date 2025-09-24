@@ -1,29 +1,29 @@
-# 📄 User Stories Cases & Use Cases – MultiMed Fusion
+# 📄 User Stories & Use Cases – MultiMed Fusion
 
 ---
 
 ## 📌 User Stories (Connextra Format)
 
 ### File Upload
-As a **doctor**, I can **upload lab reports, medical images, and audio notes** so that **I can centralize patient data in one system**.  
+I want to **upload lab reports, medical images, and audio notes** as a **doctor** so that **I have patient data stored in one system**.  
 
 ### Anonymization
-As a **patient**, I want **my sensitive personal details removed automatically** so that **my privacy is protected when my files are stored or shared**.  
+I want **my sensitive personal details automatically deleted** as a **patient** so that **my privacy is protected when my files are stored or transferred**.  
 
 ### AI Summarization
-As a **doctor**, I can **view AI-generated summaries** so that **I save time instead of reading long files**.  
+As a **doctor**, I can **view AI-generated summaries** to prevent reading of **voluminous files**.  
 
-### Original File Access
-As a **doctor**, I can **click links to original reports and scans** so that **I can verify the AI summary quickly**.  
+### Original File Viewing
+As a **doctor**, I can **view links to original reports and scans** so I can **verify the AI summary quickly**.  
 
 ### Testing & Validation
-As a **tester**, I can **use sample data to compare summaries with source files** so that **I can confirm the AI did not miss critical details**.  
+As a **tester**, I can **utilize sample files to cross-verify summaries with source files** so that **I can verify whether the AI missed any important information**.  
 
 ### Dashboard View
-As a **doctor**, I can **see a clean dashboard with summaries and file links** so that **my workflow is efficient**.  
+As a **doctor**, I can **see a tidy dashboard with summaries and links to files** so that **my process is seamless**.  
 
 ### Export Reports
-As a **doctor**, I can **export summaries to PDF/CSV** so that **I can attach them to patient records or share them with colleagues**.  
+As a **doctor**, I can **export summaries to PDF/CSV** so that **I can append them to patient records or send them to other doctors**.  
 
 ---
 
@@ -33,78 +33,74 @@ As a **doctor**, I can **export summaries to PDF/CSV** so that **I can attach th
 - **Goal:** Doctor uploads patient data files into the system.  
 - **Actor:** Doctor  
 - **Precondition:** Doctor is logged in.  
-- **Trigger:** Doctor clicks “Upload” button on dashboard.  
+- **Trigger:** Doctor clicks "Upload" button on dashboard.  
 - **Steps:**  
   1. System prompts user to select a file (PDF, DICOM, Audio).  
   2. Doctor selects file(s).  
-  3. System validates format and size.  
-  4. System stores the file and triggers anonymization.  
-- **Expected Output:** File is stored securely and anonymized version is ready.  
+  3. System verifies format and size.  
+  4. System saves the file and starts anonymization.  
+- **Expected Output:** File is saved safely and anonymized copy is ready.  
 
 ---
 
 ### UC-2: Anonymize Patient Data
 - **Goal:** Remove sensitive identifiers from uploaded files.  
-- **Actor:** System (background task)  
+- **Actor:** System (background process)  
 - **Precondition:** File is uploaded.  
-- **Trigger:** Anonymization pipeline starts automatically.  
+- **Trigger:** Anonymization pipeline executes automatically.  
 - **Steps:**  
-  1. System scans reports using regex and NLP to remove names, IDs, etc.  
+  1. System processes reports with regex and NLP to remove names, IDs, etc.  
   2. System uses `pydicom` to strip metadata from medical images.  
   3. System replaces identifiers with anonymized tokens.  
-- **Expected Output:** An anonymized copy of the file is stored.  
+- **Expected Output:** An anonymized version of the file is saved.  
 
 ---
 
 ### UC-3: Generate AI Summary
-- **Goal:** Provide doctors with a concise summary of multiple files.  
-- **Actor:** Doctor  
-- **Precondition:** Files are uploaded and anonymized.  
-- **Trigger:** Doctor requests summary from dashboard.  
+- **Goal:** Provide physicians with short summary overview of several files.  
+- **Actor:** Physician  
+- **Precondition:** Files have been uploaded and anonymized.  
+- **Trigger:** Physician requests summary through dashboard.  
 - **Steps:**  
-  1. System sends files to AI summarization pipeline.  
-  2. System combines text, image, and audio transcripts.  
+  1. System runs files through AI summarization pipeline.  
+  2. System concatenates text, image, and audio transcripts.  
   3. System generates a summary and links back to originals.  
-- **Expected Output:** A structured AI summary appears in the dashboard.  
+- **Expected Output:** Structured AI summary is presented in dashboard.  
 
 ---
 
 ### UC-4: Verify Original Files
-- **Goal:** Allow doctors to cross-check summaries.  
-- **Actor:** Doctor  
-- **Precondition:** Summary is displayed on dashboard.  
-- **Trigger:** Doctor clicks on a file link.  
+- **Goal:** Allow physicians to verify summaries.  
+- **Actor:** Physician  
+- **Precondition:** Summary is presented in dashboard.  
+- **Trigger:** Physician clicks on a file link.  
 - **Steps:**  
-  1. Doctor selects a file reference in the summary.  
-  2. System retrieves and opens the original file.  
-- **Expected Output:** Original file is viewable for verification.  
+  1. Physician clicks on a file reference in summary.  
+  2. System opens and retrieves original file.  
+- **Expected Output:** Original file is available for verification.  
 
 ---
 
 ### UC-5: Export Reports
-- **Goal:** Share or store summaries outside the system.  
-- **Actor:** Doctor  
+- **Goal:** Export or share summaries out of the system.  
+- **Actor:** Physician  
 - **Precondition:** Summary is available in dashboard.  
-- **Trigger:** Doctor clicks “Export” button.  
+- **Trigger:** Physician clicks "Export" button.  
 - **Steps:**  
-  1. System prompts format selection (PDF/CSV).  
+  1. System prompts for format selection (PDF/CSV).  
   2. Doctor selects format.  
-  3. System generates file and provides download link.  
-- **Expected Output:** Summary is downloaded as a document.  
+  3. System generates file and provides download URL.  
+- **Expected Output:** Summary is saved as a document.  
 
 ---
 
 ## 📊 Use Case Diagram
 
-The diagram show the following actors and interactions:
+The diagram depicts the following actors and interactions:
 
 - **Doctor** → Upload File, Generate AI Summary, Verify Original Files, Export Report  
 - **Patient** → Anonymize Data (expectation)  
 - **Tester** → Testing & Validation  
 - **System** → Performs anonymization, AI summarization, and file management  
-
-
 <img width="768" height="184" alt="use_case_diagram" src="https://github.com/user-attachments/assets/a7c476a9-8a91-4d84-81ff-1fd9dcdce7f2" />
-
-
 
