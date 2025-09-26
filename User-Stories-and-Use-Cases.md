@@ -102,5 +102,34 @@ The diagram depicts the following actors and interactions:
 - **Patient** → Anonymize Data (expectation)  
 - **Tester** → Testing & Validation  
 - **System** → Performs anonymization, AI summarization, and file management  
-<img width="768" height="184" alt="use_case_diagram" src="https://github.com/user-attachments/assets/a7c476a9-8a91-4d84-81ff-1fd9dcdce7f2" />
+![Use Case Image](https://github.com/vipul0999/MultiMed-Fusion/blob/main/Images/updated_use_case_diagram_clear.png)
 
+# 📊 Use Case Diagram – System Architecture (MultiMed Fusion)
+
+### Actors
+- **Doctor** → Upload files, view summaries, verify originals, export reports.  
+- **Patient** → Ensure anonymization of personal data.  
+- **Tester** → Validate summaries against original files.  
+- **System** → Perform anonymization, AI summarization, and secure storage.  
+- **Admin/IT** → Monitor system health and manage access.  
+
+### Main Use Cases
+1. Upload Medical Files (PDF, DICOM, Audio).  
+2. Anonymize Patient Data.  
+3. Generate AI Summaries.  
+4. Verify Original Files.  
+5. Export Summaries (PDF/CSV).  
+6. Testing & Validation of AI output.  
+7. Notifications when summaries are ready.  
+8. System Monitoring & Access Control.  
+![Use Case Image](https://github.com/vipul0999/MultiMed-Fusion/blob/main/Images/system_architecture.png)
+
+# 📊 Use Case to Sequence Diagram Mapping – MultiMed Fusion
+
+### Main Use Cases Represented in Sequence Diagrams
+1. **Upload Medical File** – Doctor uploads files → System validates → Stores securely → Starts anonymization.  
+2. **Anonymize Data** – System processes file → Removes identifiers → Saves anonymized copy.  
+3. **Generate AI Summary** – Doctor requests summary → System processes with AI → Returns summary with file links.  
+4. **Verify Original Files** – Doctor clicks file link → System retrieves and displays original file.  
+5. **Export Report** – Doctor requests export → System generates PDF/CSV → Provides download.  
+![Use Case Image](https://github.com/vipul0999/MultiMed-Fusion/blob/main/Images/sequence_diagram.png)
