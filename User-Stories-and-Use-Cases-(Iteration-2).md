@@ -1,4 +1,3 @@
-# 📑 Extended Use Cases – MultiMed Fusion
 
 This page documents extended system use cases for **MultiMed Fusion**.  
 They are grouped into **Core Features**, **Search & Retrieval**, **Security & Privacy**, and **Advanced Features** for easier navigation.  
