@@ -20,6 +20,8 @@ They are grouped into **Core Features**, **Search & Retrieval**, **Security & Pr
 
 **Outputs:**  
 - Confirmation message to the doctor that files were successfully uploaded and are being processed.  
+<img width="1024" height="1024" alt="uc01" src="https://github.com/user-attachments/assets/cd1f8af1-3344-4099-984a-5df4492eedc6" />
+
 
 ---
 
