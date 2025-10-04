@@ -1,4 +1,3 @@
-# Functional Requirements (Iteration 2)
 
 ## 1. Mandatory Requirements (SHALL / SHALL NOT)
 
