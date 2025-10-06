@@ -16,7 +16,8 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Problem Statement](./Problem-Statement)  
 - [Functional Requirements](./Functional-Requirements)  
 - [List of Proposed Prototypes](./List-of-Proposed-Prototypes)
-- [User Stories and Use Cases](./User-Stories-and-Use-Cases)  
+- [User Stories and Use Cases](./User-Stories-and-Use-Cases)
+- [User Stories and Use Cases](./User-Stories-and-Use-cases-(Iteration-2))
 - [Functional Requirements Iteration 2](./Functional-Requirements-‐-Iteration-2)
 - [Non Function Requirement Iteration 1](./Non‐functional-Requirements-‐-Iteration-1)
 
