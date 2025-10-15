@@ -21,6 +21,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Functional Requirements Iteration 2](./Functional-Requirements-‐-Iteration-2)
 - [Non Function Requirement Iteration 1](./Non‐functional-Requirements-‐-Iteration-1)
 - [Non Function Requirement Iteration 2](./Non‐Functional-Requirements-‐-Iteration-2)
+- [Data Management Plan](./Data-Management-Plan#data-management-plan)
 
 ### 📝 Meetings & Logs
 - [Meeting Minutes - 0](https://github.com/vipul0999/MultiMed-Fusion/wiki/Meeting-Minutes-0)  
