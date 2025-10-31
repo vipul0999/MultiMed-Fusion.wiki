@@ -1,4 +1,3 @@
-````markdown
 # MongoDB Seed Data and Collections
 
 ---
@@ -6,6 +5,7 @@
 ## A. MongoDB Collections
 
 ### 1️ Users Collection
+
 ```python
 users = {
     "id": int,            # Unique identifier
