@@ -14,7 +14,7 @@ The MultiMed-Fusion project will process various medical data types. The followi
 - `doctor_id (int)`: Unique id for doctor.
 - `first_name (string)`: Doctor’s first name.
 - `last_name (string)`: Doctor’s last name.
-- `specialty (string)`: Specialization of doctor.
+- `speciality (string)`: Specialization of doctor.
 - `contact_info (string)`: Doctor’s address, phone number, and email details.
 - `hospital_affiliation (string)`: Doctor’s hospital.
 
