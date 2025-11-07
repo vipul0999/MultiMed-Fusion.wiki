@@ -1,4 +1,3 @@
-# Problem Statement (Draft 2)
 
 - Doctors work with a lot of patient information every day—lab results, scans, prescriptions, and notes from other medical staff. The problem is that this information is spread across many different systems and comes in different formats. Some of it is stored in the hospital’s database, some come through email, and some end up in shared folders. Because of this, doctors end up wasting time trying to find and organize all the files, rather than spending that time with their patients. 
 
