@@ -14,6 +14,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 ### 📘 Project Planning
 - [Project Charter](./Project-Charter)  
 - [Problem Statement](./Problem-Statement)  
+- [Problem Statement (Draft 2)](./Problem-Statement-(Draft-2))
 - [Functional Requirements](./Functional-Requirements)  
 - [List of Proposed Prototypes](./List-of-Proposed-Prototypes)
 - [User Stories and Use Cases](./User-Stories-and-Use-Cases)
