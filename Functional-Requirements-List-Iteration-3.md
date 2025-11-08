@@ -41,6 +41,3 @@
 
 ---
 
-✅ **Note:**  
-This document defines the *functional capabilities* of the MultiMed-Fusion system. Each requirement is atomic and testable, allowing the development team to verify progress and ensure alignment with stakeholder expectations.
-
