@@ -3,7 +3,7 @@
 
 ## **1. Mandatory Requirements (SHALL / SHALL NOT)**  
 
-1. The system **SHALL** allow doctors to upload patient files in multiple formats (PDF, text, audio, and email attachments).  
+1. The system **SHALL** allow doctors and patients to upload patient files in multiple formats (PDF, text, audio, and email attachments).  
 2. The system **SHALL** extract text from uploaded files and convert it into a machine-readable format.  
 3. The system **SHALL** transcribe audio files into text before vectorization.  
 4. The system **SHALL** convert all extracted text into vector embeddings.  
