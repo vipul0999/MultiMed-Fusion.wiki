@@ -22,7 +22,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Functional Requirements](./Functional-Requirements) 
 - [Functional Requirements Iteration 2](./Functional-Requirements-‐-Iteration-2)
 - [Functional Requirements Iteration 3](./Functional-Requirements-List-Iteration-3)
-- [Functional Requirements List - Final](./Functional-Requirements--List--Final)
+- [Functional Requirements List - Final](./Functional-Requirements-List‐Final)
 - [Non Function Requirement Iteration 1](./Non‐functional-Requirements-‐-Iteration-1)
 - [Non Function Requirement Iteration 2](./Non‐Functional-Requirements-‐-Iteration-2)
 - [Data Management Plan Iteration 1](./Data-Management-Plan-(Iteration-1))
