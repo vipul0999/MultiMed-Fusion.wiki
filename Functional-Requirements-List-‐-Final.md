@@ -34,4 +34,3 @@
 2. The system MAY visualize extracted patient data (charts, timelines, dashboards).
 3. The system MAY integrate with hospital Electronic Health Record (EHR) systems.
 4. The system MAY provide alerts or notifications when new patient data is ingested.
-5. The system MAY include advanced multi-modal support (e.g., X-ray or scan image embeddings) for richer analysis.
