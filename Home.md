@@ -34,9 +34,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Meeting Minutes - 1(./Meeting-Minutes‐-1)  
 - [Meeting Minutes - 2](./Meeting-Minutes-‐-2)  
 
-### 👩‍💻 Development
-- [Backend Features](./backend_features)  
-- [Frontend Features](frontend_features) _(to be added)_  
+### 👩‍💻 Development 
 - [About the Developers](./About-the-Developers)  
 
 ---
