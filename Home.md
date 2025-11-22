@@ -31,7 +31,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 
 ### 📝 Meetings & Logs
 - [Meeting Minutes - 0](./Meeting-Minutes-‐-0)  
-- [Meeting Minutes - 1(./Meeting-Minutes‐-1)  
+- [Meeting Minutes - 1](./Meeting-Minutes‐-1)  
 - [Meeting Minutes - 2](./Meeting-Minutes-‐-2)  
 
 ### 👩‍💻 Development 
