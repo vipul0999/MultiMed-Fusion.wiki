@@ -31,9 +31,8 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 
 ### 📝 Meetings & Logs
 - [Meeting Minutes - 0](./Meeting-Minutes-‐-0)  
-- [Meeting Minutes - 1](https://github.com/vipul0999/MultiMed-Fusion/wiki/Meeting-Minutes-1)  
-- [Meeting Minutes - 2](https://github.com/vipul0999/MultiMed-Fusion/wiki/Meeting-Minutes-2)  
-- [Daily Log – 09/05/2025](Daily-Log-2025-09-05)  
+- [Meeting Minutes - 1(./Meeting-Minutes‐-1)  
+- [Meeting Minutes - 2](./Meeting-Minutes-‐-2)  
 
 ### 👩‍💻 Development
 - [Backend Features](./backend_features)  
