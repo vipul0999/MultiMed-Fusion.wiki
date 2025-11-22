@@ -14,14 +14,13 @@ MultiMed-Fusion is an AI-powered system that collects medical files (lab reports
 
 ### **Links**
 - **Project Charter**  
-  👉 *Add link:* 
+  👉 [Project Charter](./Project-Charter)
 
 - **Developer About Pages**  
-  👉 *Add link:* `/Team-Members`  
-  (Include profiles for each group member)
+  👉 [About the Developers](./About-the-Developers) 
 
 - **Problem Statement**  
-  👉 *Add link:* `/Problem-Statement`
+  👉 [Problem Statement](./Problem-Statement)
 
 ---
 
