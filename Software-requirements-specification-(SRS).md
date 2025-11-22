@@ -13,14 +13,9 @@ Use this SRS as the central hub to navigate all project-related artifacts.
 MultiMed-Fusion is an AI-powered system that collects medical files (lab reports, text, images, and audio), anonymizes them, processes them using multi-modal AI, and generates a unified summary for doctors.
 
 ### **Links**
-- **Project Charter**  
-  👉 [Project Charter](./Project-Charter)
-
-- **Developer About Pages**  
-  👉 [About the Developers](./About-the-Developers) 
-
-- **Problem Statement**  
-  👉 [Problem Statement](./Problem-Statement)
+- [Project Charter](./Project-Charter)
+- [About the Developers](./About-the-Developers) 
+- [Problem Statement](./Problem-Statement)
 
 ---
 
@@ -28,23 +23,11 @@ MultiMed-Fusion is an AI-powered system that collects medical files (lab reports
 
 This section contains all system design–related pages.
 
-### **Use Cases**  
-👉 `/Use-Cases`
-
-### **Functional Requirements (Iteration 3)**  
-👉 `/Functional-Requirements`
-
-### **Non-Functional Requirements**  
-👉 `/Non-Functional-Requirements`
-
-### **Data Management Plan**  
-👉 `/Data-Management-Plan`
-
-### **Proposed Prototypes (Iteration 2)**  
-👉 `/Proposed-Prototypes`
-
-### **System Architecture Diagrams**  
-👉 `/System-Architecture`
+- [User Stories and Use Cases](./User-Stories-and-Use-cases-(Iteration-2))
+- [Functional Requirements List - Final](./Functional-Requirements-List‐Final)
+- [Non Function Requirement Iteration 2](./Non‐Functional-Requirements-‐-Iteration-2)
+- [Data Management Plan Iteration 2](./Data-Management-Plan-(Iteration-2))
+- [List of Proposed Prototypes Iteration 2](./List-of-Proposed-Prototypes-Iteration2)
 
 ---
 
@@ -52,40 +35,9 @@ This section contains all system design–related pages.
 
 This section contains all documented meetings with the client or internal team discussions.
 
-👉 `/Meeting-Minutes-01`  
-👉 `/Meeting-Minutes-02`  
-👉 `/Meeting-Minutes-03`  
-👉 `/Meeting-Minutes-04`  
-👉 *(Add additional links as needed)*
-
----
-
-## 🔹 4. Testing & Validation
-
-### **Testing Plan**  
-👉 `/Testing-Guide`
-
-### **Test Cases & Logs**  
-👉 `/Test-Results`
-
-### **Audit Logging Notes**  
-👉 `/Audit-Logging`
-
----
-
-## 🔹 5. Additional Documentation
-
-- **Research Notes**  
-  👉 `/Research-Notes`
-
-- **Environment Setup**  
-  👉 `/Environment-Setup`
-
-- **Developer Guide**  
-  👉 `/Developer-Guide`
-
-- **Installation Guide / README**  
-  👉 `/Installation-Guide`
+- [Meeting Minutes - 0](./Meeting-Minutes-‐-0)  
+- [Meeting Minutes - 1](./Meeting-Minutes‐-1)  
+- [Meeting Minutes - 2](./Meeting-Minutes-‐-2) 
 
 ---
 
