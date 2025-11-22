@@ -28,6 +28,7 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Data Management Plan Iteration 1](./Data-Management-Plan-(Iteration-1))
 - [Data Management Plan Iteration 2](./Data-Management-Plan-(Iteration-2))
 - [MongoDB-Seed-Data-and-Collections](./MongoDB-Seed-Data-and-Collections)
+- [Software requirements specification (SRS)](./Software-requirements-specification-(SRS))
 
 ### 📝 Meetings & Logs
 - [Meeting Minutes - 0](./Meeting-Minutes-‐-0)  
