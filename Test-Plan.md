@@ -1,4 +1,4 @@
-# 🧪 Test Plan – MultiMed-Fusion
+# Test Plan – MultiMed-Fusion
 
 **Group #3 Project Title:** MultiMed-Fusion  
 **Team Members:** Sai Srinivas, Charan, Anil Panday, Vipul  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 Introduction
+##  Introduction
 
 ### Purpose of the Document
 This document outlines the testing strategy for the Medical Information Retrieval System. Its purpose is to validate the functionality, security, and reliability of the system, including multi-modal medical data processing, AI-based retrieval, and strict privacy enforcement.  
@@ -15,7 +15,7 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## 🎯 Summary of Goals
+##  Summary of Goals
 
 - Validate uploading and processing of multi-modal medical files (PDF, images, audio)  
 - Ensure correct text extraction, transcription, and vectorization  
@@ -28,7 +28,7 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## ⚠️ Constraints
+##  Constraints
 
 - Testing focuses on functional and security validation  
 - Performance/load testing is not included  
@@ -37,14 +37,14 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## 📚 References
+##  References
 
 - Functional Requirements: https://github.com/vipul0999/MultiMed-Fusion/wiki/Functional-Requirements-List%E2%80%90Final  
 - Project Repository: https://github.com/vipul0999/MultiMed-Fusion  
 
 ---
 
-## ✅ Features to be Tested
+##  Features to be Tested
 
 | Feature | Description | Requirement |
 |--------|------------|------------|
@@ -77,7 +77,7 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## 🛠️ Approach
+##  Approach
 
 ### Tools
 - Backend: Django  
@@ -101,7 +101,7 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## 📦 Test Deliverables
+##  Test Deliverables
 
 - Test cases for each functional requirement  
 - Functional and security test coverage  
@@ -109,7 +109,7 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## 🧪 Test Cases
+##  Test Cases
 
 ### Upload & Processing Tests
 
@@ -163,7 +163,7 @@ The plan ensures the system works correctly under different scenarios, including
 
 ---
 
-## ✅ Pass / Fail Criteria
+##  Pass / Fail Criteria
 
 ### Functional Tests
 - Pass: Correct behavior and outputs  
