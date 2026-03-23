@@ -4,8 +4,6 @@
 **Team Members:** Sai Srinivas, Charan, Anil Panday, Vipul  
 **Date:** March 2026  
 
-**GitHub Link:** _(Add your repo link here)_  
-
 ---
 
 ## 📌 Introduction
