@@ -45,6 +45,9 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 - [Client Meeting Minutes - 4](./Client-Meeting-Minutes-IV)
 - [Client Meeting Minutes - 5](./Client-Meeting-Minutes-V)
 
+### 🧪 Test Plan
+- [Test Plan Template](./Test-Plan)
+
 ### 👩‍💻 Development 
 - [About the Developers](./About-the-Developers)  
 
