@@ -1,6 +1,5 @@
 # Deployment Document
 
-## First Page Information
 
 Group Topic: MultiMed Fusion
 
