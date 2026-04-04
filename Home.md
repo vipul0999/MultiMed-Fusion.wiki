@@ -55,6 +55,9 @@ The system ensures **patient privacy** by anonymizing sensitive data before stor
 ### Developer Documentation
 - [Developer Documentation](./Developer-Documentation)
 
+### Deployment Documentation
+- [Deployment Documentation](./Deployment-Document)
+
 ---
 
 ## 🚀 Current Progress
