@@ -1,5 +1,3 @@
-# Burndown Checklist
-
 Wiki URL: [MultiMed-Fusion Wiki](https://github.com/vipul0999/MultiMed-Fusion/wiki)
 
 ## Completed(Completely tested and working)
